@@ -1,17 +1,15 @@
 {
   "title": "Anatomy of a Mathematical Proof",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "Theory of Knowledge",
   "description": "Interactive MicroSim for anatomy of a mathematical proof",
   "date": "2026-04-02",
   "educational": {
     "gradeLevel": [
-      "9",
-      "10",
       "11",
       "12"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Other",
     "topic": "Anatomy of a Mathematical Proof",
     "learningObjectives": [
       "TODO: Add learning objectives"

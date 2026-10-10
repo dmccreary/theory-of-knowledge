@@ -1,17 +1,15 @@
 {
   "title": "The Knowledge Framework Applied to AOKs",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "Theory of Knowledge",
   "description": "Interactive MicroSim for the knowledge framework applied to aoks",
   "date": "2026-04-02",
   "educational": {
     "gradeLevel": [
-      "9",
-      "10",
       "11",
       "12"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Other",
     "topic": "The Knowledge Framework Applied to AOKs",
     "learningObjectives": [
       "TODO: Add learning objectives"

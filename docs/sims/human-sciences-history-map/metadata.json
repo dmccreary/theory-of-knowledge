@@ -1,17 +1,15 @@
 {
   "title": "Human Sciences and History Methods Map",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "Theory of Knowledge",
   "description": "Interactive MicroSim for human sciences and history methods map",
   "date": "2026-04-02",
   "educational": {
     "gradeLevel": [
-      "9",
-      "10",
       "11",
       "12"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Other",
     "topic": "Human Sciences and History Methods Map",
     "learningObjectives": [
       "TODO: Add learning objectives"

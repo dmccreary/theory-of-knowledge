@@ -1,17 +1,15 @@
 {
   "title": "Epistemological Frameworks Comparison",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "Theory of Knowledge",
   "description": "Interactive MicroSim for epistemological frameworks comparison",
   "date": "2026-04-02",
   "educational": {
     "gradeLevel": [
-      "9",
-      "10",
       "11",
       "12"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Other",
     "topic": "Epistemological Frameworks Comparison",
     "learningObjectives": [
       "TODO: Add learning objectives"

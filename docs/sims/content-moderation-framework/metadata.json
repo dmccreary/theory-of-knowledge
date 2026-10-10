@@ -1,17 +1,15 @@
 {
   "title": "Content Moderation Decision Framework",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "Theory of Knowledge",
   "description": "Interactive MicroSim for content moderation decision framework",
   "date": "2026-04-02",
   "educational": {
     "gradeLevel": [
-      "9",
-      "10",
       "11",
       "12"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Other",
     "topic": "Content Moderation Decision Framework",
     "learningObjectives": [
       "TODO: Add learning objectives"

@@ -1,17 +1,15 @@
 {
   "title": "Language as Tool vs. Language as Constraint",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "Theory of Knowledge",
   "description": "Interactive MicroSim for language as tool vs. language as constraint",
   "date": "2026-04-02",
   "educational": {
     "gradeLevel": [
-      "9",
-      "10",
       "11",
       "12"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Other",
     "topic": "Language as Tool vs. Language as Constraint",
     "learningObjectives": [
       "TODO: Add learning objectives"

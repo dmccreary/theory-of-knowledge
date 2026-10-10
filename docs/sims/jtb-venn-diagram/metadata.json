@@ -1,17 +1,15 @@
 {
   "title": "Justified True Belief Venn Diagram",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "Theory of Knowledge",
   "description": "Interactive MicroSim for justified true belief venn diagram",
   "date": "2026-04-02",
   "educational": {
     "gradeLevel": [
-      "9",
-      "10",
       "11",
       "12"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Other",
     "topic": "Justified True Belief Venn Diagram",
     "learningObjectives": [
       "TODO: Add learning objectives"

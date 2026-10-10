@@ -1,17 +1,15 @@
 {
   "title": "The Dunning-Kruger Confidence Curve",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "Theory of Knowledge",
   "description": "Interactive MicroSim for the dunning-kruger confidence curve",
   "date": "2026-04-02",
   "educational": {
     "gradeLevel": [
-      "9",
-      "10",
       "11",
       "12"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Other",
     "topic": "The Dunning-Kruger Confidence Curve",
     "learningObjectives": [
       "TODO: Add learning objectives"

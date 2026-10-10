@@ -1,17 +1,15 @@
 {
   "title": "Cognitive Dissonance Resolution Strategies",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "Theory of Knowledge",
   "description": "Interactive MicroSim for cognitive dissonance resolution strategies",
   "date": "2026-04-02",
   "educational": {
     "gradeLevel": [
-      "9",
-      "10",
       "11",
       "12"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Other",
     "topic": "Cognitive Dissonance Resolution Strategies",
     "learningObjectives": [
       "TODO: Add learning objectives"

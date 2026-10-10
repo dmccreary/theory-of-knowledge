@@ -1,17 +1,15 @@
 {
   "title": "How Algorithms Filter Knowledge",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "Theory of Knowledge",
   "description": "Interactive MicroSim for how algorithms filter knowledge",
   "date": "2026-04-02",
   "educational": {
     "gradeLevel": [
-      "9",
-      "10",
       "11",
       "12"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Other",
     "topic": "How Algorithms Filter Knowledge",
     "learningObjectives": [
       "TODO: Add learning objectives"

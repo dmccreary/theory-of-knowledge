@@ -1,17 +1,15 @@
 {
   "title": "Information Literacy Framework",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "Theory of Knowledge",
   "description": "Interactive MicroSim for information literacy framework",
   "date": "2026-04-02",
   "educational": {
     "gradeLevel": [
-      "9",
-      "10",
       "11",
       "12"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Other",
     "topic": "Information Literacy Framework",
     "learningObjectives": [
       "TODO: Add learning objectives"

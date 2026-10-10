@@ -1,17 +1,15 @@
 {
   "title": "Ethical Checkpoints in the Research Process",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "Theory of Knowledge",
   "description": "Interactive MicroSim for ethical checkpoints in the research process",
   "date": "2026-04-02",
   "educational": {
     "gradeLevel": [
-      "9",
-      "10",
       "11",
       "12"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Other",
     "topic": "Ethical Checkpoints in the Research Process",
     "learningObjectives": [
       "TODO: Add learning objectives"

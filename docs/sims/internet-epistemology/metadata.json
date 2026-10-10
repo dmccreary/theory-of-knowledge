@@ -1,17 +1,15 @@
 {
   "title": "The Epistemology of the Internet",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "Theory of Knowledge",
   "description": "Interactive MicroSim for the epistemology of the internet",
   "date": "2026-04-02",
   "educational": {
     "gradeLevel": [
-      "9",
-      "10",
       "11",
       "12"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Other",
     "topic": "The Epistemology of the Internet",
     "learningObjectives": [
       "TODO: Add learning objectives"

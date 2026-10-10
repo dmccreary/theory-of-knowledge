@@ -1,17 +1,15 @@
 {
   "title": "Logical Fallacy Identification Guide",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "Theory of Knowledge",
   "description": "Interactive MicroSim for logical fallacy identification guide",
   "date": "2026-04-02",
   "educational": {
     "gradeLevel": [
-      "9",
-      "10",
       "11",
       "12"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Other",
     "topic": "Logical Fallacy Identification Guide",
     "learningObjectives": [
       "TODO: Add learning objectives"

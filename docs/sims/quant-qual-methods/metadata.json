@@ -1,17 +1,15 @@
 {
   "title": "Quantitative vs. Qualitative Methods in Science",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "Theory of Knowledge",
   "description": "Interactive MicroSim for quantitative vs. qualitative methods in science",
   "date": "2026-04-02",
   "educational": {
     "gradeLevel": [
-      "9",
-      "10",
       "11",
       "12"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Other",
     "topic": "Quantitative vs. Qualitative Methods in Science",
     "learningObjectives": [
       "TODO: Add learning objectives"
