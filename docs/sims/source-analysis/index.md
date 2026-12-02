@@ -1,7 +1,7 @@
 ---
 title: Primary and Secondary Source Analysis
 description: Interactive p5.js MicroSim for primary and secondary source analysis.
-image: /sims/source-analysis/source-analysis.png
+image: sims/source-analysis/source-analysis.png
 og:image: /sims/source-analysis/source-analysis.png
 twitter:image: /sims/source-analysis/source-analysis.png
 social:

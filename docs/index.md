@@ -1,6 +1,7 @@
 ---
 title: Theory of Knowledge
 description: An interactive intelligent textbook for the IB Theory of Knowledge (TOK) course featuring MicroSimulations and learning graphs.
+image: img/cover.png
 toc:
     - hide
 ---

@@ -1,7 +1,7 @@
 ---
 title: Capstone Portfolio Knowledge Web
 description: Construct a personal knowledge web that maps connections between portfolio components, TOK concepts, Areas of Knowledge, and real-world examples.
-image: /sims/capstone-portfolio-web/capstone-portfolio-web.png
+image: sims/capstone-portfolio-web/capstone-portfolio-web.png
 og:image: /sims/capstone-portfolio-web/capstone-portfolio-web.png
 twitter:image: /sims/capstone-portfolio-web/capstone-portfolio-web.png
 social:

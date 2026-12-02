@@ -1,7 +1,7 @@
 ---
 title: Content Moderation Decision Framework
 description: Interactive p5.js MicroSim for content moderation decision framework.
-image: /sims/content-moderation-framework/content-moderation-framework.png
+image: sims/content-moderation-framework/content-moderation-framework.png
 og:image: /sims/content-moderation-framework/content-moderation-framework.png
 twitter:image: /sims/content-moderation-framework/content-moderation-framework.png
 social:

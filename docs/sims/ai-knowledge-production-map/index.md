@@ -1,7 +1,7 @@
 ---
 title: Mapping AI in Knowledge Production
 description: Classify the different roles AI plays across stages of knowledge production, from data collection to dissemination.
-image: /sims/ai-knowledge-production-map/ai-knowledge-production-map.png
+image: sims/ai-knowledge-production-map/ai-knowledge-production-map.png
 og:image: /sims/ai-knowledge-production-map/ai-knowledge-production-map.png
 twitter:image: /sims/ai-knowledge-production-map/ai-knowledge-production-map.png
 social:

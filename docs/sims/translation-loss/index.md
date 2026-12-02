@@ -1,7 +1,7 @@
 ---
 title: What Is Lost in Translation
 description: Interactive p5.js MicroSim for what is lost in translation.
-image: /sims/translation-loss/translation-loss.png
+image: sims/translation-loss/translation-loss.png
 og:image: /sims/translation-loss/translation-loss.png
 twitter:image: /sims/translation-loss/translation-loss.png
 social:

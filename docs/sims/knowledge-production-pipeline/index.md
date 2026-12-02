@@ -1,7 +1,7 @@
 ---
 title: Knowledge Production Pipeline
 description: Interactive p5.js MicroSim for knowledge production pipeline.
-image: /sims/knowledge-production-pipeline/knowledge-production-pipeline.png
+image: sims/knowledge-production-pipeline/knowledge-production-pipeline.png
 og:image: /sims/knowledge-production-pipeline/knowledge-production-pipeline.png
 twitter:image: /sims/knowledge-production-pipeline/knowledge-production-pipeline.png
 social:

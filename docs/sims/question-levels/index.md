@@ -1,7 +1,7 @@
 ---
 title: From First-Order Questions to Knowledge Questions
 description: Interactive p5.js MicroSim for from first-order questions to knowledge questions.
-image: /sims/question-levels/question-levels.png
+image: sims/question-levels/question-levels.png
 og:image: /sims/question-levels/question-levels.png
 twitter:image: /sims/question-levels/question-levels.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: The Woman Who Listened to Silent Spring - Rachel Carson
 description: A graphic-novel story of how a quiet marine biologist used rigorous evidence to expose a chemical industry disinformation campaign and transform how we know what we know.
-image: /stories/rachel-carson/cover.png
+image: stories/rachel-carson/cover.png
 og:image: /stories/rachel-carson/cover.png
 twitter:image: /stories/rachel-carson/cover.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Personal and Shared Knowledge
 description: An interactive infographic examining the bidirectional relationship between personal and shared knowledge, with clickable example cards and user categorization input.
-image: /sims/personal-shared-knowledge/personal-shared-knowledge.png
+image: sims/personal-shared-knowledge/personal-shared-knowledge.png
 og:image: /sims/personal-shared-knowledge/personal-shared-knowledge.png
 twitter:image: /sims/personal-shared-knowledge/personal-shared-knowledge.png
 social:

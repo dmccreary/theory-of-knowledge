@@ -1,7 +1,7 @@
 ---
 title: Art as a Source of Knowledge
 description: Classify the different types of knowledge that art can produce.
-image: /sims/art-as-knowledge-map/art-as-knowledge-map.png
+image: sims/art-as-knowledge-map/art-as-knowledge-map.png
 og:image: /sims/art-as-knowledge-map/art-as-knowledge-map.png
 twitter:image: /sims/art-as-knowledge-map/art-as-knowledge-map.png
 social:

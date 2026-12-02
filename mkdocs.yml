@@ -102,6 +102,7 @@ nav:
 
   - Stories:
     - List of Stories: stories/index.md
+    - Story Ideas: stories/story-ideas.md
     - Andreas Vesalius - The Forbidden Bodies: stories/andreas-vesalius/index.md
     - Galileo Galilei - The Moons of Jupiter: stories/galileo-galilei/index.md
     - Mary Anning - Dragons in the Cliffs: stories/mary-anning/index.md
@@ -122,6 +123,8 @@ nav:
     - Course Description Assessment: learning-graph/course-description-assessment.md
     - Concept List: learning-graph/concept-list.md
     - Quality Metrics: learning-graph/quality-metrics.md
+    - Book Metrics: learning-graph/book-metrics.md
+    - Chapter Metrics: learning-graph/chapter-metrics.md
     - Concept Taxonomy: learning-graph/concept-taxonomy.md
     - Taxonomy Distribution: learning-graph/taxonomy-distribution.md
     - Mascot Style Guide: learning-graph/mascot-test.md
@@ -136,6 +139,7 @@ nav:
     - prompts/04-mascot-generator.md
     - prompts/05-book-chapter-generator.md
     - prompts/06-microsim-todos.md
+    - prompts/07-story-ideas.md
 
   - FAQ: faq.md
   - Glossary: glossary.md
@@ -145,6 +149,8 @@ nav:
 
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   palette:
     primary: 'teal'
     accent: 'white'
@@ -186,9 +192,12 @@ extra_javascript:
   - js/config.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
 
-watch:
-  - docs
-  - mkdocs.yml
+hooks:
+  - hooks/mkdocs_serve_warning.py
+
+exclude_docs: |
+  **/TODO.md
+  **/TODO/**
 
 copyright: Copyright &copy; 2026 Dan McCreary. Licensed under <a href="license/">CC BY-NC-SA 4.0</a> for non-commercial use.
 

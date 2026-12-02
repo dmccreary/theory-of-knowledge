@@ -1,7 +1,7 @@
 ---
 title: Ways of Knowing and Their Interactions
 description: Interactive p5.js MicroSim for ways of knowing and their interactions.
-image: /sims/ways-of-knowing-web/ways-of-knowing-web.png
+image: sims/ways-of-knowing-web/ways-of-knowing-web.png
 og:image: /sims/ways-of-knowing-web/ways-of-knowing-web.png
 twitter:image: /sims/ways-of-knowing-web/ways-of-knowing-web.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: The Demarcation Spectrum
 description: Interactive p5.js MicroSim for the demarcation spectrum.
-image: /sims/demarcation-spectrum/demarcation-spectrum.png
+image: sims/demarcation-spectrum/demarcation-spectrum.png
 og:image: /sims/demarcation-spectrum/demarcation-spectrum.png
 twitter:image: /sims/demarcation-spectrum/demarcation-spectrum.png
 social:

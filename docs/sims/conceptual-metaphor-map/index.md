@@ -1,7 +1,7 @@
 ---
 title: Conceptual Metaphor Map
 description: Interactive p5.js MicroSim for conceptual metaphor map.
-image: /sims/conceptual-metaphor-map/conceptual-metaphor-map.png
+image: sims/conceptual-metaphor-map/conceptual-metaphor-map.png
 og:image: /sims/conceptual-metaphor-map/conceptual-metaphor-map.png
 twitter:image: /sims/conceptual-metaphor-map/conceptual-metaphor-map.png
 social:

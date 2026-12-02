@@ -2,7 +2,7 @@
 title: Critical Thinking Cycle
 description: An interactive cyclical diagram that guides students through five stages of critical thinking — questioning assumptions, evaluating evidence, recognizing bias, considering alternatives, and drawing conclusions — applied to different types of knowledge claims.
 quality_score: 0
-image: /sims/critical-thinking-cycle/critical-thinking-cycle.png
+image: sims/critical-thinking-cycle/critical-thinking-cycle.png
 og:image: /sims/critical-thinking-cycle/critical-thinking-cycle.png
 twitter:image: /sims/critical-thinking-cycle/critical-thinking-cycle.png
 social:

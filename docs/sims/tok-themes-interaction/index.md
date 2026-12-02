@@ -1,7 +1,7 @@
 ---
 title: Four TOK Themes Interaction Map
 description: Interactive p5.js MicroSim for four tok themes interaction map.
-image: /sims/tok-themes-interaction/tok-themes-interaction.png
+image: sims/tok-themes-interaction/tok-themes-interaction.png
 og:image: /sims/tok-themes-interaction/tok-themes-interaction.png
 twitter:image: /sims/tok-themes-interaction/tok-themes-interaction.png
 social:

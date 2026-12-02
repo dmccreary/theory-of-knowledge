@@ -1,7 +1,7 @@
 ---
 title: Ethical Dimensions of AI
 description: Appraise the ethical trade-offs involved in AI deployment by weighing competing values such as efficiency, transparency, fairness, and autonomy.
-image: /sims/ai-ethics-dimensions/ai-ethics-dimensions.png
+image: sims/ai-ethics-dimensions/ai-ethics-dimensions.png
 og:image: /sims/ai-ethics-dimensions/ai-ethics-dimensions.png
 twitter:image: /sims/ai-ethics-dimensions/ai-ethics-dimensions.png
 social:

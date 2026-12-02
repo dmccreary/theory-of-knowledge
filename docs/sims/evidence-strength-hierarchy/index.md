@@ -1,7 +1,7 @@
 ---
 title: Evidence Strength Hierarchy
 description: Interactive p5.js MicroSim for evidence strength hierarchy.
-image: /sims/evidence-strength-hierarchy/evidence-strength-hierarchy.png
+image: sims/evidence-strength-hierarchy/evidence-strength-hierarchy.png
 og:image: /sims/evidence-strength-hierarchy/evidence-strength-hierarchy.png
 twitter:image: /sims/evidence-strength-hierarchy/evidence-strength-hierarchy.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: TOK Exhibition Object Analysis Framework
 description: Interactive p5.js MicroSim for tok exhibition object analysis framework.
-image: /sims/exhibition-analysis/exhibition-analysis.png
+image: sims/exhibition-analysis/exhibition-analysis.png
 og:image: /sims/exhibition-analysis/exhibition-analysis.png
 twitter:image: /sims/exhibition-analysis/exhibition-analysis.png
 social:

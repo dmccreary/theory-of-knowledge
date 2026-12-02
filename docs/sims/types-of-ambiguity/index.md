@@ -1,7 +1,7 @@
 ---
 title: Types of Ambiguity
 description: Interactive p5.js MicroSim for types of ambiguity.
-image: /sims/types-of-ambiguity/types-of-ambiguity.png
+image: sims/types-of-ambiguity/types-of-ambiguity.png
 og:image: /sims/types-of-ambiguity/types-of-ambiguity.png
 twitter:image: /sims/types-of-ambiguity/types-of-ambiguity.png
 social:

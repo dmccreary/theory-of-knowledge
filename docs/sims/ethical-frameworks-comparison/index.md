@@ -1,7 +1,7 @@
 ---
 title: Comparing Ethical Frameworks
 description: Interactive p5.js MicroSim for comparing ethical frameworks.
-image: /sims/ethical-frameworks-comparison/ethical-frameworks-comparison.png
+image: sims/ethical-frameworks-comparison/ethical-frameworks-comparison.png
 og:image: /sims/ethical-frameworks-comparison/ethical-frameworks-comparison.png
 twitter:image: /sims/ethical-frameworks-comparison/ethical-frameworks-comparison.png
 social:

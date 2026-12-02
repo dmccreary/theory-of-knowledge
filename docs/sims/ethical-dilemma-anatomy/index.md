@@ -1,7 +1,7 @@
 ---
 title: Anatomy of an Ethical Dilemma
 description: Interactive p5.js MicroSim for anatomy of an ethical dilemma.
-image: /sims/ethical-dilemma-anatomy/ethical-dilemma-anatomy.png
+image: sims/ethical-dilemma-anatomy/ethical-dilemma-anatomy.png
 og:image: /sims/ethical-dilemma-anatomy/ethical-dilemma-anatomy.png
 twitter:image: /sims/ethical-dilemma-anatomy/ethical-dilemma-anatomy.png
 social:

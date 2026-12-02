@@ -1,7 +1,7 @@
 ---
 title: Quantitative vs. Qualitative Methods in Science
 description: Interactive p5.js MicroSim for quantitative vs. qualitative methods in science.
-image: /sims/quant-qual-methods/quant-qual-methods.png
+image: sims/quant-qual-methods/quant-qual-methods.png
 og:image: /sims/quant-qual-methods/quant-qual-methods.png
 twitter:image: /sims/quant-qual-methods/quant-qual-methods.png
 social:

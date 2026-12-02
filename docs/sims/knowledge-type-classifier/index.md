@@ -1,7 +1,7 @@
 ---
 title: Knowledge Type Classification Game
 description: Interactive p5.js MicroSim for knowledge type classification game.
-image: /sims/knowledge-type-classifier/knowledge-type-classifier.png
+image: sims/knowledge-type-classifier/knowledge-type-classifier.png
 og:image: /sims/knowledge-type-classifier/knowledge-type-classifier.png
 twitter:image: /sims/knowledge-type-classifier/knowledge-type-classifier.png
 social:

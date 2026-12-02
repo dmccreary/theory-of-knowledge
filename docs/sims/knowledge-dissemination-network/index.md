@@ -1,7 +1,7 @@
 ---
 title: Knowledge Dissemination Network
 description: Interactive p5.js MicroSim for knowledge dissemination network.
-image: /sims/knowledge-dissemination-network/knowledge-dissemination-network.png
+image: sims/knowledge-dissemination-network/knowledge-dissemination-network.png
 og:image: /sims/knowledge-dissemination-network/knowledge-dissemination-network.png
 twitter:image: /sims/knowledge-dissemination-network/knowledge-dissemination-network.png
 social:

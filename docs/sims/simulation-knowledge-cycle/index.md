@@ -1,7 +1,7 @@
 ---
 title: How Simulations Generate Knowledge
 description: Interactive p5.js MicroSim for how simulations generate knowledge.
-image: /sims/simulation-knowledge-cycle/simulation-knowledge-cycle.png
+image: sims/simulation-knowledge-cycle/simulation-knowledge-cycle.png
 og:image: /sims/simulation-knowledge-cycle/simulation-knowledge-cycle.png
 twitter:image: /sims/simulation-knowledge-cycle/simulation-knowledge-cycle.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Justified True Belief Venn Diagram
 description: Interactive p5.js MicroSim for justified true belief venn diagram.
-image: /sims/jtb-venn-diagram/jtb-venn-diagram.png
+image: sims/jtb-venn-diagram/jtb-venn-diagram.png
 og:image: /sims/jtb-venn-diagram/jtb-venn-diagram.png
 twitter:image: /sims/jtb-venn-diagram/jtb-venn-diagram.png
 social:

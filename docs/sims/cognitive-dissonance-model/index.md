@@ -1,7 +1,7 @@
 ---
 title: Cognitive Dissonance Resolution Strategies
 description: Interactive p5.js MicroSim for cognitive dissonance resolution strategies.
-image: /sims/cognitive-dissonance-model/cognitive-dissonance-model.png
+image: sims/cognitive-dissonance-model/cognitive-dissonance-model.png
 og:image: /sims/cognitive-dissonance-model/cognitive-dissonance-model.png
 twitter:image: /sims/cognitive-dissonance-model/cognitive-dissonance-model.png
 social:

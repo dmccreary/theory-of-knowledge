@@ -1,7 +1,7 @@
 ---
 title: The Rejected Idea - Katalin Karikó and the mRNA Revolution
 description: A graphic-novel story of how a Hungarian biochemist spent forty years pursuing an idea no one believed in — modified messenger RNA — only to see it save millions of lives as the foundation of COVID-19 vaccines and earn her the Nobel Prize.
-image: /stories/katalin-kariko/cover.png
+image: stories/katalin-kariko/cover.png
 og:image: /stories/katalin-kariko/cover.png
 twitter:image: /stories/katalin-kariko/cover.png
 social:

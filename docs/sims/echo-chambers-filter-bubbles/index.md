@@ -1,7 +1,7 @@
 ---
 title: Echo Chambers and Filter Bubbles
 description: Interactive p5.js MicroSim for echo chambers and filter bubbles.
-image: /sims/echo-chambers-filter-bubbles/echo-chambers-filter-bubbles.png
+image: sims/echo-chambers-filter-bubbles/echo-chambers-filter-bubbles.png
 og:image: /sims/echo-chambers-filter-bubbles/echo-chambers-filter-bubbles.png
 twitter:image: /sims/echo-chambers-filter-bubbles/echo-chambers-filter-bubbles.png
 social:

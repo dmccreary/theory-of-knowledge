@@ -1,7 +1,7 @@
 ---
 title: Epistemological Frameworks Comparison
 description: Interactive p5.js MicroSim for epistemological frameworks comparison.
-image: /sims/epistemological-frameworks/epistemological-frameworks.png
+image: sims/epistemological-frameworks/epistemological-frameworks.png
 og:image: /sims/epistemological-frameworks/epistemological-frameworks.png
 twitter:image: /sims/epistemological-frameworks/epistemological-frameworks.png
 social:

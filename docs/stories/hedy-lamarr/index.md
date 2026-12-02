@@ -1,7 +1,7 @@
 ---
 title: The Inventor Behind the Face - Hedy Lamarr and the Genetic Fallacy
 description: A graphic-novel story of how a Hollywood actress co-invented the frequency-hopping technology behind Wi-Fi, GPS, and Bluetooth — and was ignored because of who she was.
-image: /stories/hedy-lamarr/cover.png
+image: stories/hedy-lamarr/cover.png
 og:image: /stories/hedy-lamarr/cover.png
 twitter:image: /stories/hedy-lamarr/cover.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Dimensions of Creativity
 description: Interactive p5.js MicroSim for dimensions of creativity.
-image: /sims/creativity-dimensions/creativity-dimensions.png
+image: sims/creativity-dimensions/creativity-dimensions.png
 og:image: /sims/creativity-dimensions/creativity-dimensions.png
 twitter:image: /sims/creativity-dimensions/creativity-dimensions.png
 social:

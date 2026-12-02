@@ -1,7 +1,7 @@
 ---
 title: The Certainty Spectrum Across AOKs
 description: Assess the degree of certainty achievable in different Areas of Knowledge by positioning them on a spectrum and justifying their placement.
-image: /sims/certainty-spectrum-aok/certainty-spectrum-aok.png
+image: sims/certainty-spectrum-aok/certainty-spectrum-aok.png
 og:image: /sims/certainty-spectrum-aok/certainty-spectrum-aok.png
 twitter:image: /sims/certainty-spectrum-aok/certainty-spectrum-aok.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Anatomy of an Argument
 description: Identify the premises and conclusion in a logical argument and trace the inferential connection between them.
-image: /sims/argument-anatomy/argument-anatomy.png
+image: sims/argument-anatomy/argument-anatomy.png
 og:image: /sims/argument-anatomy/argument-anatomy.png
 twitter:image: /sims/argument-anatomy/argument-anatomy.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: From Claim to Knowledge Workflow
 description: Interactive p5.js MicroSim for from claim to knowledge workflow.
-image: /sims/claim-to-knowledge-workflow/claim-to-knowledge-workflow.png
+image: sims/claim-to-knowledge-workflow/claim-to-knowledge-workflow.png
 og:image: /sims/claim-to-knowledge-workflow/claim-to-knowledge-workflow.png
 twitter:image: /sims/claim-to-knowledge-workflow/claim-to-knowledge-workflow.png
 social:

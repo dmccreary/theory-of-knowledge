@@ -1,7 +1,7 @@
 ---
 title: The Information Disorder Spectrum
 description: Interactive p5.js MicroSim for the information disorder spectrum.
-image: /sims/information-disorder-spectrum/information-disorder-spectrum.png
+image: sims/information-disorder-spectrum/information-disorder-spectrum.png
 og:image: /sims/information-disorder-spectrum/information-disorder-spectrum.png
 twitter:image: /sims/information-disorder-spectrum/information-disorder-spectrum.png
 social:

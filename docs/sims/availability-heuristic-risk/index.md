@@ -1,7 +1,7 @@
 ---
 title: How the Availability Heuristic Distorts Risk Perception
 description: Compare perceived risk (shaped by the availability heuristic) with actual statistical risk to identify where mental shortcuts distort judgment.
-image: /sims/availability-heuristic-risk/availability-heuristic-risk.png
+image: sims/availability-heuristic-risk/availability-heuristic-risk.png
 og:image: /sims/availability-heuristic-risk/availability-heuristic-risk.png
 twitter:image: /sims/availability-heuristic-risk/availability-heuristic-risk.png
 social:

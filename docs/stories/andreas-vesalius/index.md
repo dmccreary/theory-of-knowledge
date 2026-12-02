@@ -1,7 +1,7 @@
 ---
 title: Andreas Vesalius and the Forbidden Bodies
 description: A graphic-novel story of how a young Belgian anatomist defied a thousand years of unquestioned authority by dissecting human bodies and proving that the great Galen had been wrong about hundreds of things.
-image: /stories/andreas-vesalius/cover.png
+image: stories/andreas-vesalius/cover.png
 og:image: /stories/andreas-vesalius/cover.png
 twitter:image: /stories/andreas-vesalius/cover.png
 social:

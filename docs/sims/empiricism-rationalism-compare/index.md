@@ -1,7 +1,7 @@
 ---
 title: Empiricism vs. Rationalism Comparison
 description: Interactive p5.js MicroSim for empiricism vs. rationalism comparison.
-image: /sims/empiricism-rationalism-compare/empiricism-rationalism-compare.png
+image: sims/empiricism-rationalism-compare/empiricism-rationalism-compare.png
 og:image: /sims/empiricism-rationalism-compare/empiricism-rationalism-compare.png
 twitter:image: /sims/empiricism-rationalism-compare/empiricism-rationalism-compare.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: The Dragons in the Cliffs - Mary Anning
 description: A graphic-novel story of how an uneducated girl from a seaside town pulled ancient monsters from the cliffs and forced Victorian science to confront extinction, deep time, and who counts as a knower.
-image: /stories/mary-anning/cover.png
+image: stories/mary-anning/cover.png
 og:image: /stories/mary-anning/cover.png
 twitter:image: /stories/mary-anning/cover.png
 social:

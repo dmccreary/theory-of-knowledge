@@ -1,7 +1,7 @@
 ---
 title: Theory, Law, and Model Relationships
 description: Interactive p5.js MicroSim for theory, law, and model relationships.
-image: /sims/theory-law-model/theory-law-model.png
+image: sims/theory-law-model/theory-law-model.png
 og:image: /sims/theory-law-model/theory-law-model.png
 twitter:image: /sims/theory-law-model/theory-law-model.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Logical Fallacy Identification Guide
 description: Interactive p5.js MicroSim for logical fallacy identification guide.
-image: /sims/fallacy-identifier/fallacy-identifier.png
+image: sims/fallacy-identifier/fallacy-identifier.png
 og:image: /sims/fallacy-identifier/fallacy-identifier.png
 twitter:image: /sims/fallacy-identifier/fallacy-identifier.png
 social:

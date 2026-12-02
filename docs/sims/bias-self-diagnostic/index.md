@@ -1,7 +1,7 @@
 ---
 title: Cognitive Bias Self-Diagnostic Tool
 description: Assess your own susceptibility to cognitive biases by responding to realistic scenarios and reflecting on which biases were activated.
-image: /sims/bias-self-diagnostic/bias-self-diagnostic.png
+image: sims/bias-self-diagnostic/bias-self-diagnostic.png
 og:image: /sims/bias-self-diagnostic/bias-self-diagnostic.png
 twitter:image: /sims/bias-self-diagnostic/bias-self-diagnostic.png
 social:

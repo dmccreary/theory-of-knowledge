@@ -1,7 +1,7 @@
 ---
 title: Because Someone Has to Be There - Marie Colvin and the Cost of Witness
 description: A graphic-novel story of the American war correspondent who wore an eye patch, refused to leave, and gave her life to prove the wars others wanted to pretend were not happening.
-image: /stories/marie-colvin/cover.png
+image: stories/marie-colvin/cover.png
 og:image: /stories/marie-colvin/cover.png
 twitter:image: /stories/marie-colvin/cover.png
 social:

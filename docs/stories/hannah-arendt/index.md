@@ -1,7 +1,7 @@
 ---
 title: Hannah Arendt and the Truth in the Courtroom
 description: A graphic-novel story of how a philosopher traveled to Jerusalem to witness the trial of a Holocaust architect and discovered that evil could be terrifyingly ordinary — an insight that made her enemies on all sides.
-image: /stories/hannah-arendt/cover.png
+image: stories/hannah-arendt/cover.png
 og:image: /stories/hannah-arendt/cover.png
 twitter:image: /stories/hannah-arendt/cover.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Intellectual Virtues Wheel
 description: Interactive p5.js MicroSim for intellectual virtues wheel.
-image: /sims/intellectual-virtues-wheel/intellectual-virtues-wheel.png
+image: sims/intellectual-virtues-wheel/intellectual-virtues-wheel.png
 og:image: /sims/intellectual-virtues-wheel/intellectual-virtues-wheel.png
 twitter:image: /sims/intellectual-virtues-wheel/intellectual-virtues-wheel.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Debunking vs. Prebunking Effectiveness
 description: Interactive p5.js MicroSim for debunking vs. prebunking effectiveness.
-image: /sims/debunking-vs-prebunking/debunking-vs-prebunking.png
+image: sims/debunking-vs-prebunking/debunking-vs-prebunking.png
 og:image: /sims/debunking-vs-prebunking/debunking-vs-prebunking.png
 twitter:image: /sims/debunking-vs-prebunking/debunking-vs-prebunking.png
 social:

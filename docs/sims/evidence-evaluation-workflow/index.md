@@ -1,7 +1,7 @@
 ---
 title: Evidence Evaluation Workflow
 description: Interactive p5.js MicroSim for evidence evaluation workflow.
-image: /sims/evidence-evaluation-workflow/evidence-evaluation-workflow.png
+image: sims/evidence-evaluation-workflow/evidence-evaluation-workflow.png
 og:image: /sims/evidence-evaluation-workflow/evidence-evaluation-workflow.png
 twitter:image: /sims/evidence-evaluation-workflow/evidence-evaluation-workflow.png
 social:

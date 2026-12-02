@@ -1,7 +1,7 @@
 ---
 title: The Baloney Detection Kit - Carl Sagan and the Tools of Thought
 description: A graphic-novel story of how Carl Sagan turned wonder into method and gave a generation the tools to tell real science from nonsense.
-image: /stories/carl-sagan/cover.png
+image: stories/carl-sagan/cover.png
 og:image: /stories/carl-sagan/cover.png
 twitter:image: /stories/carl-sagan/cover.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: JTB Venn Diagram - Justified True Belief
 description: Interactive Venn diagram showing how knowledge emerges from the intersection of belief, truth, and justification in the classical JTB analysis.
-image: /sims/knowledge-jtb-venn/knowledge-jtb-venn.png
+image: sims/knowledge-jtb-venn/knowledge-jtb-venn.png
 og:image: /sims/knowledge-jtb-venn/knowledge-jtb-venn.png
 twitter:image: /sims/knowledge-jtb-venn/knowledge-jtb-venn.png
 social:

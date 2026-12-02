@@ -1,7 +1,7 @@
 ---
 title: Deductive vs. Inductive Reasoning
 description: Interactive p5.js MicroSim for deductive vs. inductive reasoning.
-image: /sims/deductive-inductive-comparison/deductive-inductive-comparison.png
+image: sims/deductive-inductive-comparison/deductive-inductive-comparison.png
 og:image: /sims/deductive-inductive-comparison/deductive-inductive-comparison.png
 twitter:image: /sims/deductive-inductive-comparison/deductive-inductive-comparison.png
 social:

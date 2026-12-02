@@ -1,7 +1,7 @@
 ---
 title: Language as Tool vs. Language as Constraint
 description: Interactive p5.js MicroSim for language as tool vs. language as constraint.
-image: /sims/language-tool-constraint/language-tool-constraint.png
+image: sims/language-tool-constraint/language-tool-constraint.png
 og:image: /sims/language-tool-constraint/language-tool-constraint.png
 twitter:image: /sims/language-tool-constraint/language-tool-constraint.png
 social:

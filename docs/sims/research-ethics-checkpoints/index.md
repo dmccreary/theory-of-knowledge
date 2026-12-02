@@ -1,7 +1,7 @@
 ---
 title: Ethical Checkpoints in the Research Process
 description: Interactive p5.js MicroSim for ethical checkpoints in the research process.
-image: /sims/research-ethics-checkpoints/research-ethics-checkpoints.png
+image: sims/research-ethics-checkpoints/research-ethics-checkpoints.png
 og:image: /sims/research-ethics-checkpoints/research-ethics-checkpoints.png
 twitter:image: /sims/research-ethics-checkpoints/research-ethics-checkpoints.png
 social:

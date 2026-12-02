@@ -1,7 +1,7 @@
 ---
 title: Anachronism Detection
 description: Critique historical statements by identifying anachronistic reasoning and distinguishing it from legitimate moral evaluation.
-image: /sims/anachronism-detection/anachronism-detection.png
+image: sims/anachronism-detection/anachronism-detection.png
 og:image: /sims/anachronism-detection/anachronism-detection.png
 twitter:image: /sims/anachronism-detection/anachronism-detection.png
 social:

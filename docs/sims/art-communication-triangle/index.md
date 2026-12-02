@@ -1,7 +1,7 @@
 ---
 title: The Communication Triangle of Art
 description: Analyze how meaning is constructed through the dynamic relationship among artist, artwork, and audience.
-image: /sims/art-communication-triangle/art-communication-triangle.png
+image: sims/art-communication-triangle/art-communication-triangle.png
 og:image: /sims/art-communication-triangle/art-communication-triangle.png
 twitter:image: /sims/art-communication-triangle/art-communication-triangle.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Cross-AOK Synthesis Map
 description: Compare how different Areas of Knowledge address the same epistemological concepts, identifying patterns and tensions across disciplines.
-image: /sims/aok-synthesis-map/aok-synthesis-map.png
+image: sims/aok-synthesis-map/aok-synthesis-map.png
 og:image: /sims/aok-synthesis-map/aok-synthesis-map.png
 twitter:image: /sims/aok-synthesis-map/aok-synthesis-map.png
 social:

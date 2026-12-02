@@ -1,7 +1,7 @@
 ---
 title: Anatomy of a Mathematical Proof
 description: Illustrate the logical structure of a mathematical proof by tracing how each step follows from axioms and definitions.
-image: /sims/anatomy-of-proof/anatomy-of-proof.png
+image: sims/anatomy-of-proof/anatomy-of-proof.png
 og:image: /sims/anatomy-of-proof/anatomy-of-proof.png
 twitter:image: /sims/anatomy-of-proof/anatomy-of-proof.png
 social:

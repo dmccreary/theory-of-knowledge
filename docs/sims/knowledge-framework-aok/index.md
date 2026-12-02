@@ -1,7 +1,7 @@
 ---
 title: The Knowledge Framework Applied to AOKs
 description: Interactive p5.js MicroSim for the knowledge framework applied to aoks.
-image: /sims/knowledge-framework-aok/knowledge-framework-aok.png
+image: sims/knowledge-framework-aok/knowledge-framework-aok.png
 og:image: /sims/knowledge-framework-aok/knowledge-framework-aok.png
 twitter:image: /sims/knowledge-framework-aok/knowledge-framework-aok.png
 social:

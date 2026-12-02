@@ -1,7 +1,7 @@
 ---
 title: Charles Darwin and the Finches' Beaks
 description: A graphic-novel story of how a young naturalist's five-year voyage and twenty years of quiet courage produced the most transformative idea in the history of biology.
-image: /stories/charles-darwin/cover.png
+image: stories/charles-darwin/cover.png
 og:image: /stories/charles-darwin/cover.png
 twitter:image: /stories/charles-darwin/cover.png
 social:

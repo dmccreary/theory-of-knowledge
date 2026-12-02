@@ -1,7 +1,7 @@
 ---
 title: How Algorithms Filter Knowledge
 description: Trace how algorithmic filtering transforms raw information into the curated knowledge a user actually sees.
-image: /sims/algorithm-filter-knowledge/algorithm-filter-knowledge.png
+image: sims/algorithm-filter-knowledge/algorithm-filter-knowledge.png
 og:image: /sims/algorithm-filter-knowledge/algorithm-filter-knowledge.png
 twitter:image: /sims/algorithm-filter-knowledge/algorithm-filter-knowledge.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Sense Perception and Interpretation
 description: Interactive p5.js MicroSim for sense perception and interpretation.
-image: /sims/sense-perception-pipeline/sense-perception-pipeline.png
+image: sims/sense-perception-pipeline/sense-perception-pipeline.png
 og:image: /sims/sense-perception-pipeline/sense-perception-pipeline.png
 twitter:image: /sims/sense-perception-pipeline/sense-perception-pipeline.png
 social:

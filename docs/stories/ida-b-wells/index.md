@@ -1,7 +1,7 @@
 ---
 title: The Woman Who Counted - Ida B. Wells and the Data That Shattered a Lie
 description: A graphic-novel story of how a Black journalist used rigorous data and primary sources to dismantle the myth of lynching and invent modern data journalism.
-image: /stories/ida-b-wells/cover.png
+image: stories/ida-b-wells/cover.png
 og:image: /stories/ida-b-wells/cover.png
 twitter:image: /stories/ida-b-wells/cover.png
 social:

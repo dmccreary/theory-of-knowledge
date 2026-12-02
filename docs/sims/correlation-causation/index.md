@@ -1,7 +1,7 @@
 ---
 title: Correlation vs. Causation
 description: Interactive p5.js MicroSim for correlation vs. causation.
-image: /sims/correlation-causation/correlation-causation.png
+image: sims/correlation-causation/correlation-causation.png
 og:image: /sims/correlation-causation/correlation-causation.png
 twitter:image: /sims/correlation-causation/correlation-causation.png
 social:

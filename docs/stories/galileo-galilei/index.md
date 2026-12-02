@@ -1,7 +1,7 @@
 ---
 title: The Stargazer Who Shook the Heavens - Galileo and the Moons of Jupiter
 description: A graphic-novel story of how an Italian mathematician turned a crude telescope on Jupiter and saw four tiny moons — a discovery that challenged the Church's official cosmology and forced a devout Catholic to choose between obedience and evidence.
-image: /stories/galileo-galilei/cover.png
+image: stories/galileo-galilei/cover.png
 og:image: /stories/galileo-galilei/cover.png
 twitter:image: /stories/galileo-galilei/cover.png
 social:

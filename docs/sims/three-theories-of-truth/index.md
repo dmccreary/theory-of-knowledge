@@ -1,7 +1,7 @@
 ---
 title: Three Theories of Truth Comparison
 description: Interactive p5.js MicroSim for three theories of truth comparison.
-image: /sims/three-theories-of-truth/three-theories-of-truth.png
+image: sims/three-theories-of-truth/three-theories-of-truth.png
 og:image: /sims/three-theories-of-truth/three-theories-of-truth.png
 twitter:image: /sims/three-theories-of-truth/three-theories-of-truth.png
 social:

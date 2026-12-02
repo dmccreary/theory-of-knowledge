@@ -1,7 +1,7 @@
 ---
 title: Source Credibility Analyzer
 description: Interactive p5.js MicroSim for source credibility analyzer.
-image: /sims/source-credibility-analyzer/source-credibility-analyzer.png
+image: sims/source-credibility-analyzer/source-credibility-analyzer.png
 og:image: /sims/source-credibility-analyzer/source-credibility-analyzer.png
 twitter:image: /sims/source-credibility-analyzer/source-credibility-analyzer.png
 social:

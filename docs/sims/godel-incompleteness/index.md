@@ -1,7 +1,7 @@
 ---
 title: Godel's Incompleteness Visualized
 description: Interactive p5.js MicroSim for godel's incompleteness visualized.
-image: /sims/godel-incompleteness/godel-incompleteness.png
+image: sims/godel-incompleteness/godel-incompleteness.png
 og:image: /sims/godel-incompleteness/godel-incompleteness.png
 twitter:image: /sims/godel-incompleteness/godel-incompleteness.png
 social:

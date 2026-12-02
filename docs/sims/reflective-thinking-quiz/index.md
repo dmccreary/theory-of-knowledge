@@ -1,7 +1,7 @@
 ---
 title: Reflective Thinking Quiz
 description: Assess your own reflective thinking habits by responding to scenario-based questions and reviewing feedback on your reasoning patterns.
-image: /sims/reflective-thinking-quiz/reflective-thinking-quiz.png
+image: sims/reflective-thinking-quiz/reflective-thinking-quiz.png
 og:image: /sims/reflective-thinking-quiz/reflective-thinking-quiz.png
 twitter:image: /sims/reflective-thinking-quiz/reflective-thinking-quiz.png
 social:

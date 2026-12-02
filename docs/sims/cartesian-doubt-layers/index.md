@@ -1,7 +1,7 @@
 ---
 title: Cartesian Doubt Progression
 description: Illustrate how Descartes systematically peeled away layers of belief through increasingly radical doubt.
-image: /sims/cartesian-doubt-layers/cartesian-doubt-layers.png
+image: sims/cartesian-doubt-layers/cartesian-doubt-layers.png
 og:image: /sims/cartesian-doubt-layers/cartesian-doubt-layers.png
 twitter:image: /sims/cartesian-doubt-layers/cartesian-doubt-layers.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Anatomy of an Information Warfare Campaign
 description: Interactive p5.js MicroSim for anatomy of an information warfare campaign.
-image: /sims/info-warfare-anatomy/info-warfare-anatomy.png
+image: sims/info-warfare-anatomy/info-warfare-anatomy.png
 og:image: /sims/info-warfare-anatomy/info-warfare-anatomy.png
 twitter:image: /sims/info-warfare-anatomy/info-warfare-anatomy.png
 social:

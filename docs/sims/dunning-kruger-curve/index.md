@@ -1,7 +1,7 @@
 ---
 title: The Dunning-Kruger Confidence Curve
 description: Interactive p5.js MicroSim for the dunning-kruger confidence curve.
-image: /sims/dunning-kruger-curve/dunning-kruger-curve.png
+image: sims/dunning-kruger-curve/dunning-kruger-curve.png
 og:image: /sims/dunning-kruger-curve/dunning-kruger-curve.png
 twitter:image: /sims/dunning-kruger-curve/dunning-kruger-curve.png
 social:

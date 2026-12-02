@@ -1,7 +1,7 @@
 ---
 title: Kuhn's Cycle of Scientific Revolutions
 description: Interactive p5.js MicroSim for kuhn's cycle of scientific revolutions.
-image: /sims/kuhn-cycle/kuhn-cycle.png
+image: sims/kuhn-cycle/kuhn-cycle.png
 og:image: /sims/kuhn-cycle/kuhn-cycle.png
 twitter:image: /sims/kuhn-cycle/kuhn-cycle.png
 social:

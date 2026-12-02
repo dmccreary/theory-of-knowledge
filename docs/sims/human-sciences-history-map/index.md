@@ -1,7 +1,7 @@
 ---
 title: Human Sciences and History Methods Map
 description: Interactive vis-network MicroSim for human sciences and history methods map.
-image: /sims/human-sciences-history-map/human-sciences-history-map.png
+image: sims/human-sciences-history-map/human-sciences-history-map.png
 og:image: /sims/human-sciences-history-map/human-sciences-history-map.png
 twitter:image: /sims/human-sciences-history-map/human-sciences-history-map.png
 social:

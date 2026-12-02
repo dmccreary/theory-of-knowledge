@@ -1,7 +1,7 @@
 ---
 title: The Vaccine Detective - Maurice Hilleman
 description: A graphic-novel story of how a gruff, tireless microbiologist developed more than forty vaccines, saved millions of lives, and fought the misinformation that threatened to undo his work.
-image: /stories/maurice-hilleman/cover.png
+image: stories/maurice-hilleman/cover.png
 og:image: /stories/maurice-hilleman/cover.png
 twitter:image: /stories/maurice-hilleman/cover.png
 social:

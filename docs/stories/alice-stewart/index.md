@@ -1,7 +1,7 @@
 ---
 title: The Doctor Who Wouldn't Let Go - Alice Stewart and the X-Ray Mystery
 description: A graphic-novel story of how a British epidemiologist used careful statistics to prove prenatal X-rays caused childhood cancer — and defended her finding for twenty-five years.
-image: /stories/alice-stewart/cover.png
+image: stories/alice-stewart/cover.png
 og:image: /stories/alice-stewart/cover.png
 twitter:image: /stories/alice-stewart/cover.png
 social:

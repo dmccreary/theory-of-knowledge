@@ -1,7 +1,7 @@
 ---
 title: Reductio Ad Absurdum Flowchart
 description: Interactive p5.js MicroSim for reductio ad absurdum flowchart.
-image: /sims/reductio-flowchart/reductio-flowchart.png
+image: sims/reductio-flowchart/reductio-flowchart.png
 og:image: /sims/reductio-flowchart/reductio-flowchart.png
 twitter:image: /sims/reductio-flowchart/reductio-flowchart.png
 social:

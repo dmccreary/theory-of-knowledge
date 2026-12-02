@@ -1,7 +1,7 @@
 ---
 title: Information Literacy Framework
 description: Interactive p5.js MicroSim for information literacy framework.
-image: /sims/information-literacy-framework/information-literacy-framework.png
+image: sims/information-literacy-framework/information-literacy-framework.png
 og:image: /sims/information-literacy-framework/information-literacy-framework.png
 twitter:image: /sims/information-literacy-framework/information-literacy-framework.png
 social:

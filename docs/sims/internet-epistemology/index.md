@@ -1,7 +1,7 @@
 ---
 title: The Epistemology of the Internet
 description: Interactive p5.js MicroSim for the epistemology of the internet.
-image: /sims/internet-epistemology/internet-epistemology.png
+image: sims/internet-epistemology/internet-epistemology.png
 og:image: /sims/internet-epistemology/internet-epistemology.png
 twitter:image: /sims/internet-epistemology/internet-epistemology.png
 social:

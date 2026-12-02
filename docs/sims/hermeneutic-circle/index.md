@@ -1,7 +1,7 @@
 ---
 title: The Hermeneutic Circle
 description: Interactive p5.js MicroSim for the hermeneutic circle.
-image: /sims/hermeneutic-circle/hermeneutic-circle.png
+image: sims/hermeneutic-circle/hermeneutic-circle.png
 og:image: /sims/hermeneutic-circle/hermeneutic-circle.png
 twitter:image: /sims/hermeneutic-circle/hermeneutic-circle.png
 social:

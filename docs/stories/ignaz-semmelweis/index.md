@@ -1,7 +1,7 @@
 ---
 title: The Doctor Who Counted the Dead - Semmelweis and the Invisible Killer
 description: A graphic-novel story of how a young Hungarian doctor used careful observation and statistics to uncover an invisible killer in a Vienna maternity ward — and was ridiculed for being right.
-image: /stories/ignaz-semmelweis/cover.png
+image: stories/ignaz-semmelweis/cover.png
 og:image: /stories/ignaz-semmelweis/cover.png
 twitter:image: /stories/ignaz-semmelweis/cover.png
 social:

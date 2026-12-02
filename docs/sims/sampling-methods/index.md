@@ -1,7 +1,7 @@
 ---
 title: Sampling Methods Comparison
 description: Interactive p5.js MicroSim for sampling methods comparison.
-image: /sims/sampling-methods/sampling-methods.png
+image: sims/sampling-methods/sampling-methods.png
 og:image: /sims/sampling-methods/sampling-methods.png
 twitter:image: /sims/sampling-methods/sampling-methods.png
 social:

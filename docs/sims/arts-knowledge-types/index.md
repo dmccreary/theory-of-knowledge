@@ -1,7 +1,7 @@
 ---
 title: Types of Knowledge in the Arts
 description: Compare propositional, performative, and aesthetic knowledge in terms of their epistemic characteristics and evaluate the relative strengths of each.
-image: /sims/arts-knowledge-types/arts-knowledge-types.png
+image: sims/arts-knowledge-types/arts-knowledge-types.png
 og:image: /sims/arts-knowledge-types/arts-knowledge-types.png
 twitter:image: /sims/arts-knowledge-types/arts-knowledge-types.png
 social:
