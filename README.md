@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/theory-of-knowledge/)
 [![GitHub](https://img.shields.io/badge/GitHub-dmccreary%2Ftheory--of--knowledge-blue?logo=github)](https://github.com/dmccreary/theory-of-knowledge)
 [![Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
@@ -16,7 +17,7 @@ Visit the interactive textbook at: [https://dmccreary.github.io/theory-of-knowle
 
 This is an interactive, AI-generated intelligent textbook for the **IB Theory of Knowledge (TOK)** course — a core component of the International Baccalaureate Diploma Programme. Designed for high school students ages 16–19, it examines how knowledge is produced, validated, and communicated across disciplines and cultures.
 
-Built with MkDocs and the Material theme, this textbook incorporates a learning graph with 275 interconnected concepts, interactive MicroSimulations, structured inquiry activities, and a friendly learning mascot named Sofia the Owl who guides students through epistemological questions with her signature prompt: *"But how do we know?"*
+Built with MkDocs and the Material theme (also builds with [Zensical](https://zensical.org), the Rust-based successor to MkDocs from the same team), this textbook incorporates a learning graph with 275 interconnected concepts, interactive MicroSimulations, structured inquiry activities, and a friendly learning mascot named Sofia the Owl who guides students through epistemological questions with her signature prompt: *"But how do we know?"*
 
 The 16 chapters cover the full TOK curriculum — from foundations of knowledge and theories of truth through areas of knowledge (mathematics, natural sciences, human sciences, the arts, ethics) to contemporary topics like misinformation, technology, and power. Whether you're a student preparing for the TOK essay and exhibition or an educator looking for structured course materials, this textbook provides comprehensive, accessible coverage with hands-on interactive elements.
 
@@ -38,6 +39,7 @@ This project uses MkDocs with the Material theme:
 ```bash
 pip install mkdocs
 pip install mkdocs-material
+pip install zensical   # the new, Rust-based builder
 ```
 
 ### Build and Serve Locally
@@ -46,23 +48,23 @@ Build the site:
 
 ```bash
 mkdocs build
+# or: zensical build -s
 ```
 
 Serve locally for development (with live reload):
 
 ```bash
 mkdocs serve
+# or: zensical serve
 ```
 
 Open your browser to `http://localhost:8000`
 
 ### Deploy to GitHub Pages
 
-```bash
-mkdocs gh-deploy
-```
-
-This will build the site and push it to the `gh-pages` branch.
+Every push to `main` builds and deploys automatically via
+[`.github/workflows/docs.yml`](.github/workflows/docs.yml) (GitHub Actions →
+GitHub Pages). There is no manual deploy step.
 
 ### Using the Book
 
@@ -138,6 +140,7 @@ This project is built on the shoulders of giants in the open source community:
 
 - **[MkDocs](https://www.mkdocs.org/)** — Static site generator optimized for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** — Beautiful, responsive theme
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[vis-network](https://visjs.org/)** — Network visualization library for learning graphs
 - **[MathJax](https://www.mathjax.org/)** — Mathematical notation rendering
 - **[Claude AI](https://claude.ai)** by Anthropic — AI-assisted content generation
