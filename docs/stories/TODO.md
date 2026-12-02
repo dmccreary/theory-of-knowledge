@@ -39,7 +39,7 @@
 Make sure the environment variable is set (it should already be in `~/.zshrc`):
 
 ```bash
-export GEMINI_API_KEY="AIzaSyAoOvqD5uFGQMr2xHY6EHMEILJfRAoJqV8"
+export GEMINI_API_KEY="YOUR_KEY_HERE"
 ```
 
 Then generate all remaining images:
